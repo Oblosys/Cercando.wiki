@@ -1,6 +1,9 @@
 **Dekking readers**<br/>
 Elk punt op de route moet door minstens 3 antennes gezien worden. In de huidige opzet ([pdf](https://www.dropbox.com/s/ikpi2hrzt54w12o/RFID%20Blueprint%20v01%2001052014.pdf)) is dit maximaal 1 antenne.
 
+**Blokkade van antennesignalen door objecten in de tentoonstellingsruimte**<br/>
+Precies effect onduidelijk.
+
 **Interferentie tussen readers**<br/>
 Meerdere readers dicht bij elkaar coördineren hun zendpulsen niet, zodat ze elkaars signalen beïnvloeden. Precies effect onduidelijk.
 
@@ -9,3 +12,21 @@ Precies effect onduidelijk.
 
 **Aanwezigheid van mensen in de ruimte beïnvloedt meetgegevens**<br/>
 Precies effect onduidelijk.
+
+**Verschil tussen 2d en 3d trilateratie**<br/>
+Eigenlijk hebben we te maken met bollen in de ruimte ipv. cirkels in een vlak. De multilateratie die hiervoor nodig is is een heel stuk complexer dan trilateratie. Waarschijnlijk is dit wel op te lossen door de uitkomst van de trilateratie te transformeren, maar het bepalen van die transformatie is niet triviaal.
+
+**Constanten in afstandsfunctie**<br/>
+De formule om signaalsterkte om te zetten in afstand heeft een aantal constanten die nog experimenteel in een zo ideaal mogelijke omgeving bepaald moeten worden.
+
+**Stilhangende tags geven een te laag signaal**<br/>
+Dit maakt het calibreren lastig omdat de tags aldoor bewogen moeten worden.
+
+**Orientatie en positie tags**<br/>
+Omdat de tags in de klep van de pet zitten heeft het hoofd van de drager wellicht invloed op het signaal. Ook liggen de tags plat, wat een negatieve invloed lijkt te hebben op de sterkte. Misschien zou een soort propellorpetje met het kaartje dwars erbovenop (van voren gezien in landscape orientatie) een betere keuze zijn. Precies effect onduidelijk.
+
+**Fingerprint van de ruimte en objecten daarin**<br/>
+De ruimte met muren en objecten heeft door reflectie en absorptie invloed op de signaalsterkte. Hiervoor moeten we corrigeren.
+
+**Ruis in de meetgegevens**<br/>
+Die moeten we eruit filteren.
