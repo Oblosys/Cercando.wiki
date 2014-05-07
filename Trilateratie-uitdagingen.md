@@ -28,5 +28,8 @@ Omdat de tags in de klep van de pet zitten heeft het hoofd van de drager wellich
 **Fingerprint van de ruimte en objecten daarin**<br/>
 De ruimte met muren en objecten heeft door reflectie en absorptie invloed op de signaalsterkte. Hiervoor moeten we corrigeren.
 
+**Invloed mobiele telefoons**<br/>
+Precies effect onduidelijk.
+
 **Ruis in de meetgegevens**<br/>
 Die moeten we eruit filteren.
