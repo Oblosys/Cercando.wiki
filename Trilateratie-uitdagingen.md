@@ -4,6 +4,9 @@ Elk punt op de route moet door minstens 3 antennes gezien worden. In de huidige 
 **Afbeelding van gemeten naar werkelijke positie lijkt geen functie**<br/>
 Als we uitgaan van 4 tags die op gelijke afstand van elkaar op een lijn liggen: `A----B----C----D----`, dan kunnen we vervormingen als `A---B-C---D---------` met wat wiskunde wel afbeelden op de oorspronkelijke posities. Het lijkt er echter op dat we ook resultaten als `A--B----D-------C---` krijgen (`D` lijkt dichterbij dan `C`), wat inhoudt dat de transformatie niet simpelweg een functie is. 
 
+**Hoe behandelen we uitval van een antennesignaal**<br/>
+Dit gebeurt als iemand te ver weg loopt, maar ook bij blokkade. In het eerste geval wil je het signaal negeren, maar in het tweede geval wil je waarschijnlijk de oude waarde nog even gebruiken.
+
 **Blokkade van antennesignalen door objecten in de tentoonstellingsruimte**<br/>
 Precies effect onduidelijk.
 
