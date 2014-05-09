@@ -1,5 +1,8 @@
 **Dekking readers**<br/>
-Elk punt op de route moet door minstens 3 antennes gezien worden. In de huidige opzet ([pdf](https://www.dropbox.com/s/ikpi2hrzt54w12o/RFID%20Blueprint%20v01%2001052014.pdf)) is dit maximaal 1 antenne.
+Elk punt op de route moet door minstens 3 antennes gezien worden. In de huidige opzet ([v02.pdf](https://www.dropbox.com/s/cd5ycszachrxfiz/140508%20NHMR%20RFID%20Blueprint%20v02.pdf)) is dit maximaal 1 antenne.
+
+**Afbeelding van gemeten naar werkelijke positie lijkt geen functie**<br/>
+Als we uitgaan van 4 tags die op gelijke afstand van elkaar op een lijn liggen: `A----B----C----D----`, dan kunnen we vervormingen als `A---B-C---D---------` met wat wiskunde wel afbeelden op de oorspronkelijke posities. Het lijkt er echter op dat we ook resultaten als `A--B----D-------C---` krijgen (`D` lijkt dichterbij dan `C`), wat inhoudt dat de transformatie niet simpelweg een functie is. 
 
 **Blokkade van antennesignalen door objecten in de tentoonstellingsruimte**<br/>
 Precies effect onduidelijk.
