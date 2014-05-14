@@ -1,1 +1,2 @@
-Welcome to the Cercando wiki!
+[[Trilateratie-uitdagingen]]
+[[Zoneringsuitdagingen]]
