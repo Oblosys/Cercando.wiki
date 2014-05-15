@@ -1,3 +1,5 @@
-[[Trilateratie-uitdagingen]]
+[[Reader communicatie]]
+
+[[Trilateratie uitdagingen]]
 
 [[Zoneringsuitdagingen]]
