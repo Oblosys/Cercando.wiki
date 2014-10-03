@@ -21,7 +21,7 @@ Precies effect onduidelijk.
 
 **Verschil tussen 2d en 3d trilateratie**<br/>
 Eigenlijk hebben we te maken met bollen in de ruimte ipv. cirkels in een vlak. De multilateratie die hiervoor nodig is is een heel stuk complexer dan trilateratie. Waarschijnlijk is dit wel op te lossen door de uitkomst van de trilateratie te transformeren, maar het bepalen van die transformatie is niet triviaal. **Update:** als we uitgaan van een vaste hoogte is dit eigenlijk best eenvoudig:<br/>
-`distance2d(rssi) = sqrt( distance3d(rssi)^2 - (antennaHeight - meanVisitorHeight)^2 )`
+`distance2d(rssi) = sqrt( distance3d(rssi)^2 - (antennaHeight - meanVisitorHeight)^2 )` Het gevolg is wel dat langere mensen aan antennes blijven plakken (afstand wordt 0 voordat ze eronder staan) en dat kortere mensen de antennes lijken te vermijden (afstand kan geen 0 worden).
 
 **Constanten in afstandsfunctie**<br/>
 De formule om signaalsterkte om te zetten in afstand heeft een aantal constanten die nog experimenteel in een zo ideaal mogelijke omgeving bepaald moeten worden.
