@@ -4,6 +4,7 @@
 * Correcte millimeterposities long-range antennes (die zijn misschien al correct, moeten we even controleren)
 * Correcte millimeterposities short/mid-range antennes (nu minder hoge prioriteit, maar wellicht goed ter controle)
 * Misschien nog een opmeting van de vloer zelf, zodat we zeker weten dat die 16.936m x 9.045m is, want dat is nu de basis voor alle andere posities.
+
 #### Test
 * Beschrijving van specifieke tests van woensdag, zodat ik de test kan opknippen.
 
