@@ -2,7 +2,7 @@
 #### Tekening en maten
 * Op de vloer opgemeten coördinaten van twee referentiepunten op de tekening (bv. linkerbovenhoek debat en linkeronderhoek sluis), zodat we kunnen controleren of schaal klopt.
 * Correcte millimeterposities long-range antennes (die zijn misschien al correct, moeten we even controleren)
-
+* Correcte millimeterposities short/mid-range antennes (nu minder hoge prioriteit, maar wellicht goed ter controle)
 #### Test
 * Beschrijving van specifieke tests van woensdag, zodat ik de test kan opknippen.
 
