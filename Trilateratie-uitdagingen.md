@@ -1,3 +1,4 @@
+<a href="http://xkcd.com/1457/"><img align="right" src="http://imgs.xkcd.com/comics/feedback.png"></a>
 **Dekking readers**<br/>
 Elk punt op de route moet door minstens 3 antennes gezien worden. In de huidige opzet ([v02.pdf](https://www.dropbox.com/s/cd5ycszachrxfiz/140508%20NHMR%20RFID%20Blueprint%20v02.pdf)) is dit maximaal 1 antenne.
 
