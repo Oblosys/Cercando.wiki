@@ -2,6 +2,8 @@
 
 [[User management]]
 
+[[Lucy server configuration]]
+
 ***
 
 [[Reader communicatie]]
