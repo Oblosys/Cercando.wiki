@@ -1,1 +1,1 @@
-`lucy/config/config.json`
+`~/lucy/config/config.json`
