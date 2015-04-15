@@ -12,8 +12,8 @@ Initialize readers to factory settings, and set via Expert Configuration, set th
 | Setup / setup.region: | `etsi` |
 | Setup / setup.sub_regin: | `en302208_dense` |
 | Communication  com.network.ntp_servers: | `server0.nl.pool.ntp.org server1.nl.pool.ntp.org server2.nl.pool.ntp.org server 3.nl.pool.ntp.org` (for automatically synchronizing the reader clock) |
-| Information / info.time_zone: | CET |
-| Communication / com.llrp.log_level: | debug |
+| Information / info.time_zone: | `CET` |
+| Communication / com.llrp.log_level: | `debug` |
 
 NOTE: setting log_level is very hard, as it keeps going back to 'error'. What seems to have worked was to refresh the Communication page, set the value, Submit, wait until done and press back. (Reselect Communication page to check) It is also unclear if this works at all, since the llrp log makes no mention of a log level change, and the logs look exactly the same.
 
