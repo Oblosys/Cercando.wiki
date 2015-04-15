@@ -14,4 +14,4 @@ user-manager add martijn Martijn Schrage martijn@oblomov.com
 
 When adding a user, you will be prompted to enter a password.
 
-Users and hashed passwords are stored in `lucy/config/users.json`.
+Users and hashed passwords are stored in `~/lucy/config/users.json`.
