@@ -1,0 +1,1 @@
+`lucy/config/config.json`
