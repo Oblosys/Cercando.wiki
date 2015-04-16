@@ -1,0 +1,1 @@
+![Lucy architecture overview](https://github.com/Oblosys/Cercando/raw/6e12bdfa7cfd07370260aaed52fdfb1b6ec13cc5/docs/Lucy%20Architecture.pdf)
