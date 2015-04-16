@@ -1,3 +1,5 @@
+[[Architecture overview]]
+
 [[Installation guide]]
 
 [[User management]]
