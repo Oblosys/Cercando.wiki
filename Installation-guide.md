@@ -92,7 +92,7 @@ Add to github Cercando / Settings / Deploy keys
 
 On Synology NAS: in the PHP my admin "SQL" tab (With active VPN connection, go to 10.0.0.20 in browser, login: root, no password)
 
-    GRANT ALL PRIVILEGES ON *.* TO NHMR@'10.0.0.%' IDENTIFIED BY "";
+    GRANT SELECT ON lucy_test.* TO NHMR@'10.0.0.%' IDENTIFIED BY "";
     FLUSH PRIVILEGES;
 
 (press Go)
